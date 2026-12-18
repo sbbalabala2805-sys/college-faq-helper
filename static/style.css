@@ -38,11 +38,19 @@ button {
   margin-top: .8rem;
   padding: .7rem 1.6rem;
   font-size: 1rem;
-  color: #fff;
-  background: #17406b;
+  font-weight: bold;
+  color: white;
+  background: #7654c8;
   border: 0;
   border-radius: 8px;
   cursor: pointer;
+  display: flex;
+align-items: center;
+gap: 8px;
+}
+
+button:hover {
+  background: #5939a8;
 }
 
 .reply {
@@ -65,4 +73,31 @@ button {
 .note {
   color: #5b6b7b;
   font-size: .9rem;
+}
+.image-button {
+  background: none;
+  border: none;
+  padding: 0;
+  cursor: pointer;
+}
+
+.image-button img {
+  width: 60px;
+  height: 60px;
+  object-fit: contain;
+}
+.image-button {
+    background: transparent;
+    border: none;
+    padding: 0;
+    margin: 10px auto;
+    cursor: pointer;
+    display: block;
+}
+
+.image-button img {
+  width: 100px;
+  height: 100px;
+  object-fit: contain;
+  display: block;
 }
